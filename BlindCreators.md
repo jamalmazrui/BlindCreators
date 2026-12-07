@@ -1091,8 +1091,8 @@ An accessibility consultant with more than 27 years in information technology, w
 
 Profiles:
 
-- [VoiceAmerica guest page](https://www.voiceamerica.com/guest/59028/jim-homme)
 - [GitHub](https://github.com/jhomme)
+- [VoiceAmerica guest page](https://www.voiceamerica.com/guest/59028/jim-homme)
 
 ### Apps
 
@@ -2030,8 +2030,8 @@ Profiles:
 
 ### Apps
 
-- [Ramblio](https://apps.apple.com/us/app/ramblio/id6749940956) — An audio-first social network for iPhone, Windows, Mac, and the web, built around short voice recordings, live hangouts, communities, and games by ear.
-- [TweeseCake](https://tweesecake.app/) — A lightweight Windows and Mac client that brings Mastodon, Bluesky, Telegram, GitHub, RSS, and other services into one keyboard-driven window.
+- [Ramblio](https://apps.apple.com/us/app/ramblio/id6749940956) — An audio-first social network for iPhone, Windows, Mac, and the web, where members post short voice recordings, talk live in hangouts, gather in communities, and play games by ear.
+- [TweeseCake](https://tweesecake.app/) — A lightweight Windows and Mac client that brings Mastodon, Bluesky, Telegram, GitHub, RSS, and other services into one keyboard-driven window of simple lists, and can also be run without its window.
 
 ## Jim Stovall {#cr-stovall}
 
@@ -2127,7 +2127,7 @@ Profiles:
 
 ### Apps
 
-- NVDA (co-founder) — Co-created the NVDA screen reader, the free, open-source screen reader for Windows.
+- NVDA (co-founder) — Co-created the NVDA screen reader.
 - [OSARA](https://github.com/jcsteh/osara) — Makes the REAPER digital-audio workstation accessible on Windows and macOS.
 - [ReaKontrol](https://reakontrol.jantrid.net/) — A REAPER extension that integrates Native Instruments Komplete Kontrol keyboards with REAPER on Windows and Mac, and reports their changes to screen reader users.
 
@@ -2167,7 +2167,7 @@ Profiles:
 ### Apps
 
 - [CAPTCHA Be Gone](https://getaccessibleapps.com/) — A service and browser integration that solves CAPTCHAs accessibly.
-- NVDA Remote (co-created) — Co-created NVDA Remote;
+- NVDA Remote (co-created) — Co-created NVDA Remote.
 - [QRead](https://getaccessibleapps.com/) — An accessible Windows e-reader for documents and books.
 
 ## Sam Tupy {#cr-tupy}
@@ -2202,9 +2202,9 @@ Co-founder and Director of TetraLogical, Chair of the W3C Board of Directors and
 
 Profiles:
 
-- [Website](https://tink.uk/)
 - [LinkedIn](https://linkedin.com/in/lwatson)
 - [Mastodon](https://w3c.social/@tink)
+- [Website](https://tink.uk/)
 
 ### Presentations
 
