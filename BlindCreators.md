@@ -1,6 +1,6 @@
 ---
 title: "Blind Creators"
-subtitle: "A Directory of 151 People Authoring Books, Developing Apps, or Making Presentations While Blind or Low Vision"
+subtitle: "A Directory of 152 People Authoring Books, Developing Apps, or Making Presentations While Blind or Low Vision"
 description: "A directory of people who are blind or have low vision and who author books, develop apps, or make presentations, merging Blind Authors, Blind Developers, and Blind Presenters."
 author: "Jamal Mazrui"
 date: "December 2026"
@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 toc: true
 toc-depth: 2
-abstract: "A consolidated directory of 151 people who are blind or have low vision and who create in one or more of three ways: authoring books, developing apps, or making presentations. Creators are listed alphabetically by last name, each with a Profiles list and up to three works in every category that applies. It merges the companion Blind Authors, Blind Developers, and Blind Presenters directories."
+abstract: "A consolidated directory of 152 people who are blind or have low vision and who create in one or more of three ways: authoring books, developing apps, or making presentations. Creators are listed alphabetically by last name, each with a Profiles list and up to three works in every category that applies. It merges the companion Blind Authors, Blind Developers, and Blind Presenters directories."
 keywords: [blindness, low vision, accessibility, blind authors, blind developers, blind presenters, screen readers]
 ---
 
@@ -27,7 +27,7 @@ A person qualifies in a category on these terms:
 - **Apps.** The creator is blind or has low vision; created or led the development of the app or tool; the app is reachable today through a working link to where it can be obtained and used; and it has been actively developed or maintained in 2020 or later.
 - **Presentations.** The creator is blind or has low vision; the work is contemporary, from 2010 onward; it shows sustained, notable leadership rather than a one-off clip — such as a keynote at a recognized event, an established regularly published series, a body of at least three published works, or professional standing like a broadcasting role; and the creator holds the role in their own right.
 
-The directory holds 151 people in all. Of these, 63 appear as book authors, 50 as app developers, and 57 as presenters. Those figures add up to more than 151 because 17 people work in more than one category — for example, an author who also speaks, or a developer who also writes — and each of them is counted once here, with every category that applies shown under their single entry. Fifteen of them work in two categories, and two, Tony Gebhard and Brian Hartgen, work in all three.
+The directory holds 152 people in all. Of these, 63 appear as book authors, 51 as app developers, and 57 as presenters. Those figures add up to more than 152 because 17 people work in more than one category — for example, an author who also speaks, or a developer who also writes — and each of them is counted once here, with every category that applies shown under their single entry. Fifteen of them work in two categories, and two, Tony Gebhard and Brian Hartgen, work in all three.
 
 The directory is English-language in scope: it relies on books, code, talks, and sources that can be read, run, or followed in English. Blind creators who publish or present in other languages are not represented here.
 
@@ -42,6 +42,7 @@ The directory is English-language in scope: it relies on books, code, talks, and
 - [Jesse Anderson](#cr-anderson)
 - [Gianluca Apollaro](#cr-apollaro)
 - [Taylor Arndt](#cr-arndt)
+- [Sina Bahram](#cr-bahram)
 - [Toni Barth](#cr-barth)
 - [Jeff Bishop](#cr-bishop)
 - [Amy Bovaird](#cr-bovaird)
@@ -190,7 +191,7 @@ The directory is English-language in scope: it relies on books, code, talks, and
 
 ## By the Numbers {#by-the-numbers}
 
-- 151 creators: 63 authors, 50 developers and 57 presenters.
+- 152 creators: 63 authors, 51 developers and 57 presenters.
 - 15 people work in two of the three ways, and 2 people in all three.
 
 ## Tony Acosta {#cr-acosta}
@@ -287,6 +288,19 @@ Profiles:
 ### Books
 
 - [Getting Started with the MacBook Neo (2026)](https://taylorarndt.gumroad.com/l/macbook-neo) — A hands-on setup guide for blind and low-vision users of Apple's MacBook Neo, walking through configuring a new machine from first boot.
+
+## Sina Bahram {#cr-bahram}
+
+A blind computer scientist in North Carolina who founded the inclusive design firm Prime Access Consulting, and was honored by the White House as a Champion of Change in 2012 for making science and technology more accessible.
+
+Profiles:
+
+- [GitHub](https://github.com/sinabahram)
+- [Prime Access Consulting](https://www.pac.bz/)
+
+### Apps
+
+- [Anova Oven Bridge](https://github.com/sinabahram/anova-oven-bridge) — Built so that a blind cook can run the oven without sight: one typed command such as bake at 350 for 20 minutes starts, changes or times a cook, and each answer says whether the oven itself confirmed it, in plain text a screen reader or braille display can read.
 
 ## Toni Barth {#cr-barth}
 
@@ -858,6 +872,7 @@ Profiles:
 
 - [Paperback](https://paperback.dev/) — A free, fast, fully accessible document and e-book reader for Windows, macOS and Linux, with paid Android and iOS editions, whose 1.0 release in October 2026 reads EPUB, PDF (with OCR of scanned pages), MOBI and AZW3, comic archives, M4B and MP3 audiobooks and many older formats, speaks MathML through MathCAT, and navigates by headings, pages, links and tables.
 - [Codestats](https://github.com/trypsynth/codestats) — A very fast command-line code-analysis tool that reports detailed statistics about a codebase across 544 programming languages, with prebuilt binaries for Linux, macOS, and Windows.
+- [MacDirStat](https://github.com/trypsynth/MacDirStat) — A free, signed disk-usage app for macOS 15 and later, inspired by WinDirStat: pick a drive, press Go, and get a tree of every file and folder sorted by size, read easily with VoiceOver.
 
 ## Haben Girma {#cr-girma}
 
@@ -2281,7 +2296,7 @@ Profiles:
 
 ## Conclusion {#conclusion}
 
-Read together, the 151 entries make one point plainly: blind and low-vision people are producing finished, publicly available work — books you can buy, software you can install, and series you can subscribe to — not prototypes or promises. Every item here was included only after a working link to the actual work could be confirmed, so the directory doubles as a set of live starting points rather than a list of names.
+Read together, the 152 entries make one point plainly: blind and low-vision people are producing finished, publicly available work — books you can buy, software you can install, and series you can subscribe to — not prototypes or promises. Every item here was included only after a working link to the actual work could be confirmed, so the directory doubles as a set of live starting points rather than a list of names.
 
 The 17 people who appear in more than one category are worth noticing. The lines between author, developer, and presenter are thin: someone who builds a screen-reader tool often documents it in a book and demonstrates it on a podcast. Assistive technology in particular runs through all three categories at once, as subject, as tool, and as the thing being taught.
 
