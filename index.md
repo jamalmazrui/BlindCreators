@@ -1,6 +1,6 @@
 ---
 title: "Blind Creators"
-subtitle: "A Directory of 156 People Authoring Books, Developing Apps, or Making Presentations While Blind or Low Vision"
+subtitle: "A Directory of 157 People Authoring Books, Developing Apps, or Making Presentations While Blind or Low Vision"
 description: "A directory of people who are blind or have low vision and who author books, develop apps, or make presentations, merging Blind Authors, Blind Developers, and Blind Presenters."
 author: "Jamal Mazrui"
 date: "December 2026"
@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 toc: true
 toc-depth: 2
-abstract: "A consolidated directory of 156 people who are blind or have low vision and who create in one or more of three ways: authoring books, developing apps, or making presentations. Creators are listed alphabetically by last name, each with a Profiles list and up to three works in every category that applies. It merges the companion Blind Authors, Blind Developers, and Blind Presenters directories."
+abstract: "A consolidated directory of 157 people who are blind or have low vision and who create in one or more of three ways: authoring books, developing apps, or making presentations. Creators are listed alphabetically by last name, each with a Profiles list and up to three works in every category that applies. It merges the companion Blind Authors, Blind Developers, and Blind Presenters directories."
 keywords: [blindness, low vision, accessibility, blind authors, blind developers, blind presenters, screen readers]
 ---
 
@@ -27,7 +27,7 @@ A person qualifies in a category on these terms:
 - **Apps.** The creator is blind or has low vision; created or led the development of the app or tool; the app is reachable today through a working link to where it can be obtained and used; and it has been actively developed or maintained in 2020 or later.
 - **Presentations.** The creator is blind or has low vision; the work is contemporary, from 2010 onward; it shows sustained, notable leadership rather than a one-off clip — such as a keynote at a recognized event, an established regularly published series, a body of at least three published works, or professional standing like a broadcasting role; and the creator holds the role in their own right.
 
-The directory holds 156 people in all. Of these, 63 appear as book authors, 53 as app developers, and 60 as presenters. Those figures add up to more than 156 because 18 people work in more than one category — for example, an author who also speaks, or a developer who also writes — and each of them is counted once here, with every category that applies shown under their single entry. Sixteen of them work in two categories, and two, Tony Gebhard and Brian Hartgen, work in all three.
+The directory holds 157 people in all. Of these, 63 appear as book authors, 54 as app developers, and 60 as presenters. Those figures add up to more than 157 because 18 people work in more than one category — for example, an author who also speaks, or a developer who also writes — and each of them is counted once here, with every category that applies shown under their single entry. Sixteen of them work in two categories, and two, Tony Gebhard and Brian Hartgen, work in all three.
 
 The directory is English-language in scope: it relies on books, code, talks, and sources that can be read, run, or followed in English. Blind creators who publish or present in other languages are not represented here.
 
@@ -87,6 +87,7 @@ The directory is English-language in scope: it relies on books, code, talks, and
 - [Tony Gebhard](#cr-gebhard)
 - [Quin Gillespie](#cr-gillespie)
 - [Haben Girma](#cr-girma)
+- [Jonathan Godfrey](#cr-godfrey)
 - [M. Leona Godin](#cr-godin)
 - [David Goldfield](#cr-goldfield)
 - [Sherry Gomes](#cr-gomes)
@@ -195,7 +196,7 @@ The directory is English-language in scope: it relies on books, code, talks, and
 
 ## By the Numbers {#by-the-numbers}
 
-- 156 creators: 63 authors, 53 developers and 60 presenters.
+- 157 creators: 63 authors, 54 developers and 60 presenters.
 - 16 people work in two of the three ways, and 2 people in all three.
 
 ## Tony Acosta {#cr-acosta}
@@ -915,6 +916,14 @@ Profiles:
 ### Presentations
 
 - [Keynote addresses](https://habengirma.com/) — Keynote presentations for organizations worldwide, including a TIME100 Talk, on disability and innovation.
+
+## Jonathan Godfrey {#cr-godfrey}
+
+A blind statistician at Massey University in New Zealand and national president of Blind Citizens New Zealand, who created and maintains the BrailleR package for R.
+
+### Apps
+
+- [BrailleR](https://github.com/ajrgodfrey/BrailleR) — He began BrailleR in 2011 to give blind statistics students access to R's graphs, and still maintains it on CRAN.
 
 ## M. Leona Godin {#cr-godin}
 
@@ -2336,7 +2345,7 @@ Profiles:
 
 ## Conclusion {#conclusion}
 
-Read together, the 156 entries make one point plainly: blind and low-vision people are producing finished, publicly available work — books you can buy, software you can install, and series you can subscribe to — not prototypes or promises. Every item here was included only after a working link to the actual work could be confirmed, so the directory doubles as a set of live starting points rather than a list of names.
+Read together, the 157 entries make one point plainly: blind and low-vision people are producing finished, publicly available work — books you can buy, software you can install, and series you can subscribe to — not prototypes or promises. Every item here was included only after a working link to the actual work could be confirmed, so the directory doubles as a set of live starting points rather than a list of names.
 
 The 18 people who appear in more than one category are worth noticing. The lines between author, developer, and presenter are thin: someone who builds a screen-reader tool often documents it in a book and demonstrates it on a podcast. Assistive technology in particular runs through all three categories at once, as subject, as tool, and as the thing being taught.
 
