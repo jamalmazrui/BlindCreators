@@ -1,6 +1,6 @@
 ---
 title: "Blind Creators"
-subtitle: "A Directory of 152 People Authoring Books, Developing Apps, or Making Presentations While Blind or Low Vision"
+subtitle: "A Directory of 154 People Authoring Books, Developing Apps, or Making Presentations While Blind or Low Vision"
 description: "A directory of people who are blind or have low vision and who author books, develop apps, or make presentations, merging Blind Authors, Blind Developers, and Blind Presenters."
 author: "Jamal Mazrui"
 date: "December 2026"
@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 toc: true
 toc-depth: 2
-abstract: "A consolidated directory of 152 people who are blind or have low vision and who create in one or more of three ways: authoring books, developing apps, or making presentations. Creators are listed alphabetically by last name, each with a Profiles list and up to three works in every category that applies. It merges the companion Blind Authors, Blind Developers, and Blind Presenters directories."
+abstract: "A consolidated directory of 154 people who are blind or have low vision and who create in one or more of three ways: authoring books, developing apps, or making presentations. Creators are listed alphabetically by last name, each with a Profiles list and up to three works in every category that applies. It merges the companion Blind Authors, Blind Developers, and Blind Presenters directories."
 keywords: [blindness, low vision, accessibility, blind authors, blind developers, blind presenters, screen readers]
 ---
 
@@ -27,7 +27,7 @@ A person qualifies in a category on these terms:
 - **Apps.** The creator is blind or has low vision; created or led the development of the app or tool; the app is reachable today through a working link to where it can be obtained and used; and it has been actively developed or maintained in 2020 or later.
 - **Presentations.** The creator is blind or has low vision; the work is contemporary, from 2010 onward; it shows sustained, notable leadership rather than a one-off clip — such as a keynote at a recognized event, an established regularly published series, a body of at least three published works, or professional standing like a broadcasting role; and the creator holds the role in their own right.
 
-The directory holds 152 people in all. Of these, 63 appear as book authors, 51 as app developers, and 57 as presenters. Those figures add up to more than 152 because 17 people work in more than one category — for example, an author who also speaks, or a developer who also writes — and each of them is counted once here, with every category that applies shown under their single entry. Fifteen of them work in two categories, and two, Tony Gebhard and Brian Hartgen, work in all three.
+The directory holds 154 people in all. Of these, 63 appear as book authors, 52 as app developers, and 58 as presenters. Those figures add up to more than 154 because 17 people work in more than one category — for example, an author who also speaks, or a developer who also writes — and each of them is counted once here, with every category that applies shown under their single entry. Fifteen of them work in two categories, and two, Tony Gebhard and Brian Hartgen, work in all three.
 
 The directory is English-language in scope: it relies on books, code, talks, and sources that can be read, run, or followed in English. Blind creators who publish or present in other languages are not represented here.
 
@@ -44,6 +44,7 @@ The directory is English-language in scope: it relies on books, code, talks, and
 - [Taylor Arndt](#cr-arndt)
 - [Sina Bahram](#cr-bahram)
 - [Toni Barth](#cr-barth)
+- [Brandon Biggs](#cr-biggs)
 - [Jeff Bishop](#cr-bishop)
 - [Amy Bovaird](#cr-bovaird)
 - [John Boyer](#cr-boyer)
@@ -57,6 +58,7 @@ The directory is English-language in scope: it relies on books, code, talks, and
 - [Kim Charlson](#cr-charlson)
 - [Ann Chiappetta](#cr-chiappetta)
 - [Peggy Chong](#cr-chong)
+- [Robin Christopherson](#cr-christopherson)
 - [Belo Cipriani](#cr-cipriani)
 - [Naomi Cohn](#cr-cohn)
 - [Brandon Cole (d. 2024)](#cr-cole)
@@ -191,7 +193,7 @@ The directory is English-language in scope: it relies on books, code, talks, and
 
 ## By the Numbers {#by-the-numbers}
 
-- 152 creators: 63 authors, 51 developers and 57 presenters.
+- 154 creators: 63 authors, 52 developers and 58 presenters.
 - 15 people work in two of the three ways, and 2 people in all three.
 
 ## Tony Acosta {#cr-acosta}
@@ -313,6 +315,14 @@ Profiles:
 ### Apps
 
 - [RABBIT](https://github.com/Timtam/rabbit) — The REAPER Accessibility Bootstrap and Bundle Installation Tool, a small Windows and macOS program, written in Rust, that installs and keeps up to date REAPER, OSARA, SWS, ReaPack, ReaKontrol, and other extensions in a few steps, so a screen reader user need not hunt through download pages or fight inaccessible installers.
+
+## Brandon Biggs {#cr-biggs}
+
+A nearly blind researcher and the CEO of XR Navigation, who developed Audiom as a Georgia Tech Ph.D. student and engineer at the Smith-Kettlewell Eye Research Institute.
+
+### Apps
+
+- [Audiom](https://audiom.net/) — A map viewer and editor that blind people can explore by sound and text, built with Christopher Toth at XR Navigation and the Smith-Kettlewell Eye Research Institute.
 
 ## Jeff Bishop {#cr-bishop}
 
@@ -503,6 +513,14 @@ Profiles:
 - [Don Mahoney: Television Star (2021)](https://www.amazon.com/Don-Mahoney-Television-Peggy-Chong/dp/1098082958) — A biography of a blind entertainer who kept his blindness secret through a long television career.
 - [Karsten Ohnstad: I Wanted to Be a Teacher Just Like My Dad (2018)](https://www.smashwords.com/books/view/831366) — A biography of a Minnesota boy who loses his sight over two years and must remake his path toward his dream of teaching, learning to trust himself as a blind man.
 - [John Swearingen: Know Your Place Blind Boy! (2017)](https://www.smashwords.com/books/view/741764) — A biography of a man blinded at thirteen who battled prejudice to win an education, become a teacher, and champion quality schooling for all children in the American South after the Civil War.
+
+## Robin Christopherson {#cr-christopherson}
+
+A blind accessibility leader, Head of Digital Inclusion at AbilityNet in the United Kingdom, who hosted the daily Dot to Dot podcast and co-hosts RNIB Tech Talk.
+
+### Presentations
+
+- [Dot to Dot](https://tunein.com/podcasts/p961547) — His daily five-minute podcast of Alexa skills and tips, which ran for more than 3,300 episodes until March 2026.
 
 ## Belo Cipriani {#cr-cipriani}
 
@@ -2296,7 +2314,7 @@ Profiles:
 
 ## Conclusion {#conclusion}
 
-Read together, the 152 entries make one point plainly: blind and low-vision people are producing finished, publicly available work — books you can buy, software you can install, and series you can subscribe to — not prototypes or promises. Every item here was included only after a working link to the actual work could be confirmed, so the directory doubles as a set of live starting points rather than a list of names.
+Read together, the 154 entries make one point plainly: blind and low-vision people are producing finished, publicly available work — books you can buy, software you can install, and series you can subscribe to — not prototypes or promises. Every item here was included only after a working link to the actual work could be confirmed, so the directory doubles as a set of live starting points rather than a list of names.
 
 The 17 people who appear in more than one category are worth noticing. The lines between author, developer, and presenter are thin: someone who builds a screen-reader tool often documents it in a book and demonstrates it on a podcast. Assistive technology in particular runs through all three categories at once, as subject, as tool, and as the thing being taught.
 
