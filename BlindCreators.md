@@ -1,6 +1,6 @@
 ---
 title: "Blind Creators"
-subtitle: "A Directory of 155 People Authoring Books, Developing Apps, or Making Presentations While Blind or Low Vision"
+subtitle: "A Directory of 156 People Authoring Books, Developing Apps, or Making Presentations While Blind or Low Vision"
 description: "A directory of people who are blind or have low vision and who author books, develop apps, or make presentations, merging Blind Authors, Blind Developers, and Blind Presenters."
 author: "Jamal Mazrui"
 date: "December 2026"
@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 toc: true
 toc-depth: 2
-abstract: "A consolidated directory of 155 people who are blind or have low vision and who create in one or more of three ways: authoring books, developing apps, or making presentations. Creators are listed alphabetically by last name, each with a Profiles list and up to three works in every category that applies. It merges the companion Blind Authors, Blind Developers, and Blind Presenters directories."
+abstract: "A consolidated directory of 156 people who are blind or have low vision and who create in one or more of three ways: authoring books, developing apps, or making presentations. Creators are listed alphabetically by last name, each with a Profiles list and up to three works in every category that applies. It merges the companion Blind Authors, Blind Developers, and Blind Presenters directories."
 keywords: [blindness, low vision, accessibility, blind authors, blind developers, blind presenters, screen readers]
 ---
 
@@ -27,7 +27,7 @@ A person qualifies in a category on these terms:
 - **Apps.** The creator is blind or has low vision; created or led the development of the app or tool; the app is reachable today through a working link to where it can be obtained and used; and it has been actively developed or maintained in 2020 or later.
 - **Presentations.** The creator is blind or has low vision; the work is contemporary, from 2010 onward; it shows sustained, notable leadership rather than a one-off clip — such as a keynote at a recognized event, an established regularly published series, a body of at least three published works, or professional standing like a broadcasting role; and the creator holds the role in their own right.
 
-The directory holds 155 people in all. Of these, 63 appear as book authors, 52 as app developers, and 59 as presenters. Those figures add up to more than 155 because 17 people work in more than one category — for example, an author who also speaks, or a developer who also writes — and each of them is counted once here, with every category that applies shown under their single entry. Fifteen of them work in two categories, and two, Tony Gebhard and Brian Hartgen, work in all three.
+The directory holds 156 people in all. Of these, 63 appear as book authors, 53 as app developers, and 60 as presenters. Those figures add up to more than 156 because 18 people work in more than one category — for example, an author who also speaks, or a developer who also writes — and each of them is counted once here, with every category that applies shown under their single entry. Sixteen of them work in two categories, and two, Tony Gebhard and Brian Hartgen, work in all three.
 
 The directory is English-language in scope: it relies on books, code, talks, and sources that can be read, run, or followed in English. Blind creators who publish or present in other languages are not represented here.
 
@@ -142,6 +142,7 @@ The directory is English-language in scope: it relies on books, code, talks, and
 - [Jalil Mortazavi](#cr-mortazavi)
 - [Jonathan Mosen](#cr-mosen)
 - [Marc Mulcahy](#cr-mulcahy)
+- [Atakan Nalbant](#cr-nalbant)
 - [Dave Nason](#cr-nason)
 - [Chris Nova](#cr-nova-chris)
 - [Kim Nova](#cr-nova-kim)
@@ -194,8 +195,8 @@ The directory is English-language in scope: it relies on books, code, talks, and
 
 ## By the Numbers {#by-the-numbers}
 
-- 155 creators: 63 authors, 52 developers and 59 presenters.
-- 15 people work in two of the three ways, and 2 people in all three.
+- 156 creators: 63 authors, 53 developers and 60 presenters.
+- 16 people work in two of the three ways, and 2 people in all three.
 
 ## Tony Acosta {#cr-acosta}
 
@@ -488,7 +489,7 @@ Profiles:
 
 ## Ann Chiappetta {#cr-chiappetta}
 
-A poet and memoirist.
+A blind author and poet who hosts the FIA Author Collective podcast for Friends in Art on ACB Media.
 
 Profiles:
 
@@ -499,6 +500,10 @@ Profiles:
 - [Words of Life: Poems and Essays (2019)](https://www.amazon.com/Words-Life-Essays-Ann-Chiappetta/dp/1795513845) — Poems, essays, and flash fiction on nature, vision loss, family, and the writing life.
 - [Follow Your Dog: A Story of Love and Trust (2017)](https://www.amazon.com/dp/B076RT2GKP) — A memoir about the trust and partnership between a handler and her guide dogs.
 - [Upwelling: Poems (2016)](https://www.amazon.com/Upwelling-Poems-Ann-Chiappetta/dp/1537464906) — Her debut poetry collection: 23 short, accessible poems on guide dogs, marriage, grief, and adjusting to blindness.
+
+### Presentations
+
+- [FIA Author Collective](https://fia-author-collective.pinecast.co/) — Her interview show on the craft of writing and the publishing world, with established authors as guests.
 
 ## Peggy Chong {#cr-chong}
 
@@ -1692,6 +1697,14 @@ Profiles:
 
 - [VoiceView](https://www.amazon.com/b?node=21213727011) — Amazon's built-in screen reader for Fire tablets, Fire TV, and Echo Show smart displays.
 
+## Atakan Nalbant {#cr-nalbant}
+
+A blind developer in Turkey, founder and CEO of Binclusive, an accessibility platform for product teams, and builder of its Content Studio for audio description.
+
+### Apps
+
+- [Binclusive Content Studio](https://studio.binclusive.io/signup) — An AI audio description studio for blind and visually impaired viewers, which continues his earlier Omni Describer project.
+
 ## Dave Nason {#cr-nason}
 
 A blind member of the AppleVis editorial team and co-host of the AppleVis Extra podcast who also produces solo quick-tip VoiceOver demonstrations.
@@ -2323,9 +2336,9 @@ Profiles:
 
 ## Conclusion {#conclusion}
 
-Read together, the 155 entries make one point plainly: blind and low-vision people are producing finished, publicly available work — books you can buy, software you can install, and series you can subscribe to — not prototypes or promises. Every item here was included only after a working link to the actual work could be confirmed, so the directory doubles as a set of live starting points rather than a list of names.
+Read together, the 156 entries make one point plainly: blind and low-vision people are producing finished, publicly available work — books you can buy, software you can install, and series you can subscribe to — not prototypes or promises. Every item here was included only after a working link to the actual work could be confirmed, so the directory doubles as a set of live starting points rather than a list of names.
 
-The 17 people who appear in more than one category are worth noticing. The lines between author, developer, and presenter are thin: someone who builds a screen-reader tool often documents it in a book and demonstrates it on a podcast. Assistive technology in particular runs through all three categories at once, as subject, as tool, and as the thing being taught.
+The 18 people who appear in more than one category are worth noticing. The lines between author, developer, and presenter are thin: someone who builds a screen-reader tool often documents it in a book and demonstrates it on a podcast. Assistive technology in particular runs through all three categories at once, as subject, as tool, and as the thing being taught.
 
 The directory is deliberately bounded. It covers English-language work, it counts sole-authored books rather than collaborations, it counts apps with recent development activity rather than abandoned ones, and it counts presenters who lead in their own right. Those limits mean many worthy creators fall outside any single edition; the boundaries are meant to keep each entry verifiable, not to mark the edge of what blind people create.
 
