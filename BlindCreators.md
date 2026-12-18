@@ -1,6 +1,6 @@
 ---
 title: "Blind Creators"
-subtitle: "A Directory of 157 People Authoring Books, Developing Apps, or Making Presentations While Blind or Low Vision"
+subtitle: "A Directory of 161 People Authoring Books, Developing Apps, or Making Presentations While Blind or Low Vision"
 description: "A directory of people who are blind or have low vision and who author books, develop apps, or make presentations, merging Blind Authors, Blind Developers, and Blind Presenters."
 author: "Jamal Mazrui"
 date: "December 2026"
@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 toc: true
 toc-depth: 2
-abstract: "A consolidated directory of 157 people who are blind or have low vision and who create in one or more of three ways: authoring books, developing apps, or making presentations. Creators are listed alphabetically by last name, each with a Profiles list and up to three works in every category that applies. It merges the companion Blind Authors, Blind Developers, and Blind Presenters directories."
+abstract: "A consolidated directory of 161 people who are blind or have low vision and who create in one or more of three ways: authoring books, developing apps, or making presentations. Creators are listed alphabetically by last name, each with a Profiles list and up to three works in every category that applies. It merges the companion Blind Authors, Blind Developers, and Blind Presenters directories."
 keywords: [blindness, low vision, accessibility, blind authors, blind developers, blind presenters, screen readers]
 ---
 
@@ -27,7 +27,7 @@ A person qualifies in a category on these terms:
 - **Apps.** The creator is blind or has low vision; created or led the development of the app or tool; the app is reachable today through a working link to where it can be obtained and used; and it has been actively developed or maintained in 2020 or later.
 - **Presentations.** The creator is blind or has low vision; the work is contemporary, from 2010 onward; it shows sustained, notable leadership rather than a one-off clip — such as a keynote at a recognized event, an established regularly published series, a body of at least three published works, or professional standing like a broadcasting role; and the creator holds the role in their own right.
 
-The directory holds 157 people in all. Of these, 63 appear as book authors, 54 as app developers, and 60 as presenters. Those figures add up to more than 157 because 18 people work in more than one category — for example, an author who also speaks, or a developer who also writes — and each of them is counted once here, with every category that applies shown under their single entry. Sixteen of them work in two categories, and two, Tony Gebhard and Brian Hartgen, work in all three.
+The directory holds 161 people in all. Of these, 66 appear as book authors, 55 as app developers, and 60 as presenters. Those figures add up to more than 161 because 18 people work in more than one category — for example, an author who also speaks, or a developer who also writes — and each of them is counted once here, with every category that applies shown under their single entry. Sixteen of them work in two categories, and two, Tony Gebhard and Brian Hartgen, work in all three.
 
 The directory is English-language in scope: it relies on books, code, talks, and sources that can be read, run, or followed in English. Blind creators who publish or present in other languages are not represented here.
 
@@ -100,6 +100,7 @@ The directory is English-language in scope: it relies on books, code, talks, and
 - [Alex Hall](#cr-hall)
 - [Brian Hartgen](#cr-hartgen)
 - [Debbie Hazelton](#cr-hazelton)
+- [Ted Henter](#cr-henter)
 - [Mary Hiland](#cr-hiland)
 - [Donna W. Hill](#cr-hill-donna)
 - [James Tate Hill](#cr-hill-james)
@@ -150,6 +151,7 @@ The directory is English-language in scope: it relies on books, code, talks, and
 - [Gary O'Donoghue](#cr-odonoghue)
 - [James H. Omvig](#cr-omvig)
 - [Ann K. Parsons](#cr-parsons)
+- [David Paterson](#cr-paterson)
 - [Ken Perry](#cr-perry)
 - [Chris Peterson](#cr-peterson)
 - [J. Pinto](#cr-pinto)
@@ -182,10 +184,12 @@ The directory is English-language in scope: it relies on books, code, talks, and
 - [Abbie Johnson Taylor](#cr-taylor)
 - [James "Jamie" Teh](#cr-teh)
 - [Carter Temm](#cr-temm)
+- [Sabriye Tenberken](#cr-tenberken)
 - [Jeff Thompson](#cr-thompson)
 - [Christopher "Q" Toth](#cr-toth)
 - [Sam Tupy](#cr-tupy)
 - [Larry Turnbull (d. 2020)](#cr-turnbull)
+- [Geerat Vermeij](#cr-vermeij)
 - [Léonie Watson](#cr-watson)
 - [Erik Weihenmayer](#cr-weihenmayer)
 - [Peter White](#cr-white)
@@ -196,7 +200,7 @@ The directory is English-language in scope: it relies on books, code, talks, and
 
 ## By the Numbers {#by-the-numbers}
 
-- 157 creators: 63 authors, 54 developers and 60 presenters.
+- 161 creators: 66 authors, 55 developers and 60 presenters.
 - 16 people work in two of the three ways, and 2 people in all three.
 
 ## Tony Acosta {#cr-acosta}
@@ -1090,6 +1094,18 @@ A minister, counselor and educator, blind since birth, who has long helped run A
 
 - [On the Inside Track](https://on-the-inside-track.pinecast.co/) — Her monthly ACB Radio interview show, in which guests talk about their lives, relationships and inner growth.
 
+## Ted Henter {#cr-henter}
+
+Blind since a 1978 car accident, he co-founded Henter-Joyce in 1987 and led the creation of the JAWS screen reader.
+
+Profiles:
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Ted_Henter)
+
+### Apps
+
+- [JAWS](https://www.freedomscientific.com/products/software/jaws/) — He co-founded Henter-Joyce, the company that made JAWS, and wrote its first version with Rex Skipper.
+
 ## Mary Hiland {#cr-hiland}
 
 A writer, retired nonprofit leader, and longtime guide dog handler.
@@ -1791,6 +1807,18 @@ Profiles:
 
 - [The Demmies: A Novel (2017)](https://www.amazon.com/Demmies-Novel-Ann-K-Parsons-ebook/dp/B077SH2VQK) — A science-fiction novel.
 
+## David Paterson {#cr-paterson}
+
+A former governor of New York, legally blind, and a radio host.
+
+Profiles:
+
+- [Website](https://governordavidpaterson.com/)
+
+### Books
+
+- [Black, Blind, & In Charge: A Story of Visionary Leadership and Overcoming Adversity (2020)](https://governordavidpaterson.com/store) — A memoir of overcoming disability and racial prejudice to become a state senator, lieutenant governor, and governor of New York.
+
 ## Ken Perry {#cr-perry}
 
 Senior software engineer at the American Printing House for the Blind (APH) and a volunteer programming instructor; a contributor to the Liblouis braille translation library (see Liblouis).
@@ -2207,6 +2235,14 @@ Profiles:
 
 - [AI Content Describer](https://github.com/cartertemm/AI-content-describer) — An NVDA add-on that uses AI to describe images and on-screen content.
 
+## Sabriye Tenberken {#cr-tenberken}
+
+A German Tibetologist, blind since age twelve, who set up the first school for blind children in Tibet.
+
+### Books
+
+- [My Path Leads to Tibet: The Inspiring Story of the Blind Woman Who Brought Hope to the Children of Tibet (2003)](https://www.casadellibro.com/ebook-my-path-leads-to-tibet/9781628723700/15763549) — How she founded a school for blind children in Tibet, where they had been shunned and abandoned.
+
 ## Jeff Thompson {#cr-thompson}
 
 The founder and host of the Blind Abilities podcast.
@@ -2259,6 +2295,18 @@ Profiles:
 ### Presentations
 
 - [Handy Around the House](https://www.acbmedia.org/) — His own ACB Radio show sharing home-repair and maintenance tips for blind and low-vision listeners.
+
+## Geerat Vermeij {#cr-vermeij}
+
+An evolutionary biologist and paleontologist, blind since age three, and Distinguished Professor Emeritus at the University of California, Davis.
+
+Profiles:
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Geerat_J._Vermeij)
+
+### Books
+
+- [The Evolutionary World: How Adaptation Explains Everything from Seashells to Civilization (2010)](https://www.barnesandnoble.com/w/evolutionary-world-geerat-j-vermeij/1100355914?type=eBook) — Argues that evolution by adaptation explains not only living things but genomes and languages, economies, and human civilization.
 
 ## Léonie Watson {#cr-watson}
 
@@ -2345,7 +2393,7 @@ Profiles:
 
 ## Conclusion {#conclusion}
 
-Read together, the 157 entries make one point plainly: blind and low-vision people are producing finished, publicly available work — books you can buy, software you can install, and series you can subscribe to — not prototypes or promises. Every item here was included only after a working link to the actual work could be confirmed, so the directory doubles as a set of live starting points rather than a list of names.
+Read together, the 161 entries make one point plainly: blind and low-vision people are producing finished, publicly available work — books you can buy, software you can install, and series you can subscribe to — not prototypes or promises. Every item here was included only after a working link to the actual work could be confirmed, so the directory doubles as a set of live starting points rather than a list of names.
 
 The 18 people who appear in more than one category are worth noticing. The lines between author, developer, and presenter are thin: someone who builds a screen-reader tool often documents it in a book and demonstrates it on a podcast. Assistive technology in particular runs through all three categories at once, as subject, as tool, and as the thing being taught.
 
